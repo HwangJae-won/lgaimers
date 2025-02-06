@@ -58435,3 +58435,290 @@ UnicodeEncodeError: 'ascii' codec can't encode characters in position 18-20: ord
 2025-02-05 15:32:31,382:INFO:_display_container: 3
 2025-02-05 15:32:31,382:INFO:[]
 2025-02-05 15:32:31,382:INFO:compare_models() successfully completed......................................
+2025-02-05 15:35:29,952:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-02-05 15:35:29,953:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-02-05 15:35:29,953:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-02-05 15:35:29,953:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-02-05 15:53:59,185:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54872 (\N{HANGUL SYLLABLE HWAN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51088 (\N{HANGUL SYLLABLE JA}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,187:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,188:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,188:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:53:59,188:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,970:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54872 (\N{HANGUL SYLLABLE HWAN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,970:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51088 (\N{HANGUL SYLLABLE JA}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,970:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,970:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,970:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:54:27,971:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:53,715:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\947153464.py:6: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.countplot(x=train_x["불임 원인 클러스터"], palette="viridis")
+
+2025-02-05 15:57:54,004:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,004:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,004:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,004:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 53364 (\N{HANGUL SYLLABLE KEUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 47084 (\N{HANGUL SYLLABLE REO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 53552 (\N{HANGUL SYLLABLE TEO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:54,005:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,041:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,041:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,041:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,041:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 53364 (\N{HANGUL SYLLABLE KEUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 47084 (\N{HANGUL SYLLABLE REO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 53552 (\N{HANGUL SYLLABLE TEO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 47553 (\N{HANGUL SYLLABLE RING}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,042:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 44208 (\N{HANGUL SYLLABLE GYEOL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,043:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,043:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48320 (\N{HANGUL SYLLABLE BYEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 15:57:57,043:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 54872 (\N{HANGUL SYLLABLE HWAN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:42,348:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:42,748:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:43,103:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:43,472:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:43,843:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:44,184:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:13: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:00:44,566:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 45224 (\N{HANGUL SYLLABLE NAM}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,567:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,567:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,567:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,568:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,568:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,568:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,574:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 49888 (\N{HANGUL SYLLABLE SIN}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,574:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,574:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 50668 (\N{HANGUL SYLLABLE YEO}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,575:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\2891974057.py:16: UserWarning: Glyph 48512 (\N{HANGUL SYLLABLE BU}) missing from current font.
+  plt.tight_layout()
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49888 (\N{HANGUL SYLLABLE SIN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50668 (\N{HANGUL SYLLABLE YEO}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,877:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48512 (\N{HANGUL SYLLABLE BU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,878:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 45224 (\N{HANGUL SYLLABLE NAM}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,878:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,878:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,878:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:00:44,878:WARNING:c:\conda\envs\lg\Lib\site-packages\IPython\core\pylabtools.py:170: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.canvas.print_figure(bytes_io, **kw)
+
+2025-02-05 16:01:50,624:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:01:50,981:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:01:51,322:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:01:51,689:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:01:52,082:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
+2025-02-05 16:01:52,530:WARNING:C:\Users\김민성\AppData\Local\Temp\ipykernel_30432\3421458071.py:17: FutureWarning: 
+
+The `ci` parameter is deprecated. Use `errorbar=None` for the same effect.
+
+  sns.barplot(x=train_x[col], y=train_y, ci=None)
+
