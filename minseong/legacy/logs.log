@@ -1,0 +1,5 @@
+2025-02-09 12:45:29,781:WARNING:/opt/homebrew/anaconda3/envs/cdm_env/lib/python3.10/site-packages/xgboost/core.py:158: UserWarning: [12:45:29] WARNING: /Users/runner/work/xgboost/xgboost/src/learner.cc:740: 
+Parameters: { "use_label_encoder" } are not used.
+
+  warnings.warn(smsg, UserWarning)
+
