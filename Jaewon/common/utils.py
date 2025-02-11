@@ -14,6 +14,10 @@ def read_split_data(data_path):
     
     X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
     
+    print(f'Train Size:{len(X_train)}')
+    print(f'Validation Size:{len(X_val)}')
+    print(f'Test Size:{len(test)}')
+    
     return X_train, X_val, y_train, y_val, test
 
 def evaluate_metrics(y_true, y_pred, y_prob):
@@ -39,8 +43,5 @@ def evaluate_metrics(y_true, y_pred, y_prob):
     
     print("Evaluation Metrics:")
     for key, value in metrics.items():
-        if key == 'Confusion Matrix':
-            print(f"{key}:\n{value}")
-        else:
             print(f"{key}: {value:.4f}")
     return metrics
