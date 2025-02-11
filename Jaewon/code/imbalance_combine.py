@@ -59,4 +59,8 @@ def imbalance_method(method, X_train, y_train):
     else:
         raise ValueError(f"Unsupported method: {method}. Choose from ['smote', 'adasyn', 'borderline_smote', 'svm_smote', 'smote_enn', 'smote_tomek', 'borderline_smote_enn'].")
 
+    
+    print(f'Before size of data{len(X_train)}')
+    print(f'After size of data{len(X_resampled)}')
+    
     return X_resampled, y_resampled
