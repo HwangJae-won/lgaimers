@@ -39,9 +39,11 @@ def encode_treatment_type(treatment_str):
         'is_ICI': 0,
         'is_GIFT': 0,
         'is_FER': 0,
+        'is_Generic_DI': 0,  # 추가
+        'is_IVI': 0,         # 추가
         'has_BLASTOCYST': 0,
         'has_AH': 0,
-        'is_Unknown': 0  # Unknown을 별도 특성으로 추가
+        'is_Unknown': 0
     }
     
     if pd.isna(treatment_str) or treatment_str == 'Unknown':
@@ -67,6 +69,10 @@ def encode_treatment_type(treatment_str):
             encoded['is_GIFT'] = 1
         if 'FER' in treatment:
             encoded['is_FER'] = 1
+        if 'Generic DI' in treatment:
+            encoded['is_Generic_DI'] = 1
+        if 'IVI' in treatment:
+            encoded['is_IVI'] = 1
         if 'BLASTOCYST' in treatment:
             encoded['has_BLASTOCYST'] = 1
         if 'AH' in treatment:
@@ -143,7 +149,7 @@ def encode_data(df):
     categorical_columns = {
         '시술 시기 코드': None,
         '시술 유형': None,
-        '배란 유도 유형': ['알 수 없음', '기록되지 않은 시행'],  # 결측값을 별도 카테고리로 처리
+        '배란 유도 유형': ['알 수 없음'],  # 결측값을 별도 카테고리로 처리
         '난자 출처': ['알 수 없음'],  # 결측값을 별도 카테고리로 처리
         '정자 출처': ['미할당']  # 결측값을 별도 카테고리로 처리
     }
