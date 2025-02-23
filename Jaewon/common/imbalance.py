@@ -33,6 +33,10 @@ def imbalance_method(method, X_train, y_train):
     elif method == "borderline_smote":
         sm = BorderlineSMOTE(kind='borderline-1', random_state=42)  # kind='borderline-2'도 가능
         X_resampled, y_resampled = sm.fit_resample(X_train, y_train)
+    
+    elif method == "borderline_smote_2":
+        sm = BorderlineSMOTE(kind='borderline-2', random_state=42)  # kind='borderline-2'도 가능
+        X_resampled, y_resampled = sm.fit_resample(X_train, y_train)
         
     elif method == "svm_smote":
         svm_s = SVMSMOTE(random_state=42)
@@ -57,7 +61,7 @@ def imbalance_method(method, X_train, y_train):
         X_resampled, y_resampled = pipeline.fit_resample(X_train, y_train)
 
     else:
-        raise ValueError(f"Unsupported method: {method}. Choose from ['smote', 'adasyn', 'borderline_smote', 'svm_smote', 'smote_enn', 'smote_tomek', 'borderline_smote_enn'].")
+        raise ValueError(f"Unsupported method: {method}. Choose from ['smote', 'adasyn', 'borderline_smote', 'borderline_smote_2', 'svm_smote', 'smote_enn', 'smote_tomek', 'borderline_smote_enn'].")
 
     
     print(f'Before size of data{len(X_train)}')
