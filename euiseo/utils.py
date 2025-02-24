@@ -54,5 +54,15 @@ def evaluate_metrics(y_true, y_pred, y_prob):
 
     print("Evaluation Metrics:")
     for key, value in metrics.items():
-        print(f"{key}: {value:.4f}")
+        if key == "Confusion Matrix":
+            print(f"\n{key}:")
+            cm_df = pd.DataFrame(
+                value,
+                index=["Actual 0", "Actual 1"],
+                columns=["Predicted 0", "Predicted 1"],
+            )
+            print(cm_df)
+        else:
+            print(f"{key}: {value:.4f}")
+
     return metrics
