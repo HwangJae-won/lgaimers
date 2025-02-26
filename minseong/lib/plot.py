@@ -3,26 +3,37 @@ import pandas as pd
 import seaborn as sns
 import math
 
-def plot_pareto_chart(df, column, target_column):
+import pandas as pd
+import matplotlib.pyplot as plt
+
+def plot_pareto_chart(df, column, target_series):
     """
     특정 컬럼과 타겟 변수를 비교하는 누적형 Pareto Chart를 개별적으로 생성하는 함수.
     
     Parameters:
         df (pd.DataFrame): 데이터프레임
         column (str): 분석할 컬럼명
-        target_column (str): 타겟 컬럼명 (0 또는 1)
+        target_series (pd.Series): 타겟 값 (0 또는 1)으로 이루어진 시리즈
     """
     # 🔹 데이터 유효성 검사
     if column not in df.columns:
         print(f"⚠ Warning: Column '{column}' not found in DataFrame.")
         return
 
+    if len(df) != len(target_series):
+        print(f"⚠ Warning: DataFrame과 target_series 길이가 일치하지 않습니다.")
+        return
+
     # 🔹 전체 target에서 1 비율 계산
-    df[target_column] = df[target_column].astype(float)
-    total_target_ratio = df[target_column].mean() * 100  # 전체 1 비율(%)
+    target_series = target_series.astype(float)
+    total_target_ratio = target_series.mean() * 100  # 전체 1 비율(%)
+
+    # 🔹 데이터프레임 병합 (groupby 용이하게)
+    df_temp = df.copy()
+    df_temp["target"] = target_series
 
     # 🔹 데이터 비율 계산
-    feature_counts = df.groupby([column, target_column]).size().unstack(fill_value=0)
+    feature_counts = df_temp.groupby([column, "target"]).size().unstack(fill_value=0)
     feature_counts.columns = ["count_0", "count_1"]
     feature_counts["total"] = feature_counts["count_0"] + feature_counts["count_1"]
 
@@ -39,9 +50,9 @@ def plot_pareto_chart(df, column, target_column):
     plt.bar(feature_counts.index, feature_counts["percentage_0"], bottom=feature_counts["percentage_1"], color="#1f77b4", alpha=0.8, label="0")
 
     plt.xlabel(column)
-    if len(feature_counts) >=8 :
+    if len(feature_counts) >= 8:
         plt.xticks(rotation='vertical')
-    plt.title(f"{column} - {target_column}")
+    plt.title(f"{column} - Target")
 
     # 🔹 Target에서 1 전체 비율 점선 추가 (빨간색)
     plt.axhline(total_target_ratio, color='red', linestyle='dashed', linewidth=1.5, label=f"Overall 1% ({total_target_ratio:.2f}%)")
@@ -57,10 +68,11 @@ def plot_pareto_chart(df, column, target_column):
                      ha='center', va='bottom', fontsize=10, color='black')
 
     # 범례 추가
-    plt.legend(title=target_column)
+    plt.legend(title="Target")
 
     # 그래프 출력
     plt.show()
+
 
 def plot_binary_chart(df, column, target_column):
 
