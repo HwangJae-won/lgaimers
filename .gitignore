@@ -9,3 +9,6 @@ Jaewon/code/__pycache__/
 Jaewon/common/__pycache__/
 
 Jaewon/code/process_data/
+Jaewon/LightGBM/
+Jaewon/checkpoint/
+Jaewon/t2g-former/
