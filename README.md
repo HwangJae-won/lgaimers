@@ -15,23 +15,18 @@ LG Aimers 데이터 분석 경진대회 과제. 난임 시술(IVF/DI) 임상 데
 
 ## 저장소 구조
 
-팀원별 작업 폴더 구조를 유지합니다 (파일명은 대회 진행 중 실험 로그 성격이 강해 원본 그대로 보존):
-
 ```
-Jaewon/     — 대표 분석 파이프라인 (아래 참고)
-euiseo/     — 멀티-핫 시술유형 인코딩, 비율형 파생 피처
-eunuhi/     — 순서형 나이 인코딩 + 멀티라벨 이진 인코딩
-minseong/   — Optuna 튜닝 + Voting 앙상블 기반 제출 파이프라인, feature selection 실험
+code/   — 전처리·EDA·모델링·제출 코드 전부
 ```
 
-## 대표 분석 파이프라인 (Jaewon)
+## 분석 파이프라인
 
-`Jaewon/code/Processing_0218.ipynb` → `Jaewon/code/Modeling_tuning.ipynb` 순으로 진행되는
-end-to-end 파이프라인을 기본 분석 방법으로 채택합니다. 공통 유틸은 `Jaewon/common/`:
+`code/Processing_0218.ipynb` → `code/Modeling_tuning.ipynb` 순으로 진행되는
+end-to-end 파이프라인이 기본 분석 방법입니다. 공통 유틸: `code/utils.py`, `code/imbalance.py`.
 
-- `common/utils.py::read_split_data` — train/test 로드, `ID` 드롭, `train_test_split(stratify=y)`로 train/val 분리
-- `common/utils.py::evaluate_metrics` — ROC-AUC/F1/Precision/Recall/Accuracy/Confusion Matrix 일괄 출력
-- `common/imbalance.py::imbalance_method` — SMOTE / ADASYN / BorderlineSMOTE / SVMSMOTE / SMOTEENN / SMOTETomek / BorderlineSMOTE+ENN 파이프라인을 문자열 옵션으로 선택 적용 (val/test에는 적용 금지)
+- `utils.py::read_split_data` — train/test 로드, `ID` 드롭, `train_test_split(stratify=y)`로 train/val 분리
+- `utils.py::evaluate_metrics` — ROC-AUC/F1/Precision/Recall/Accuracy/Confusion Matrix 일괄 출력
+- `imbalance.py::imbalance_method` — SMOTE / ADASYN / BorderlineSMOTE / SVMSMOTE / SMOTEENN / SMOTETomek / BorderlineSMOTE+ENN 파이프라인을 문자열 옵션으로 선택 적용 (val/test에는 적용 금지)
 
 **전처리 / 피처 엔지니어링** (`Processing_0218.ipynb`):
 
@@ -51,21 +46,8 @@ end-to-end 파이프라인을 기본 분석 방법으로 채택합니다. 공통
 - `OrdinalEncoder(handle_unknown="use_encoded_value", unknown_value=-1)`로 범주형 인코딩 (train에 fit, val/test는 transform만)
 - `pycaret.classification`으로 모델 비교(`compare_models`) 후 GBC/LightGBM/CatBoost를 `tune_model(optimize="AUC")`로 개별 튜닝
 - Bagging(`BaggingClassifier`) / Stacking(`stack_models`) / Soft Voting(`blend_models`) 앙상블 비교
-- TabNet(`pytorch_tabnet`) 실험 진행 중 (K-Fold + `TabNetClassifier`) — 미완성/실험 단계이며 커밋명의 "PSO"는 코드상 구현이 확인되지 않음. 재사용 시 검증 필요
+- TabNet(`pytorch_tabnet`) 실험 진행 중 (K-Fold + `TabNetClassifier`) — 미완성/실험 단계
 - 최종 제출: `sample_submission["probability"]`에 `predict_proba[:, 1]` 대입 후 `submission/`에 저장
-
-## 팀원 브랜치에서 가져온 재사용 가치 있는 기법
-
-이번 정리에서 `main`에 없던 **`euiseo/` 폴더 전체를 새로 편입**했습니다. 그 외 브랜치의 다음 기법들은
-Jaewon 파이프라인과 비교해 대안적 접근으로 참고할 가치가 있어 기록해둡니다 (자동 병합은 하지 않음 — 실데이터로 검증 필요):
-
-- **`euiseo/encoding.py`** — `특정 시술 유형`을 `is_IVF`/`is_ICSI`/... 멀티-핫 인코딩 + 조합 플래그(`is_single_treatment`, `is_multiple_treatments`, `is_same_treatment_combination`)로 처리. Jaewon의 3분류(IVF/DI/Unknown) target encoding보다 정보 손실이 적은 대안. 또한 `이식 비율`, `저장 비율`, `ICSI 성공률`, `배아 생존율`, `DI_성공률`, `IVF_성공률`, `fertility_decline_index`(35세 초과분) 등 비율형 파생 피처가 Jaewon 파이프라인에는 없어 추가 검토 가치 있음. (주의: 원본 스크립트는 `LabelEncoder`를 컬럼마다 재사용하고 train만 처리해 test에 그대로 재사용 불가 — 이식 시 인코더를 컬럼별로 분리하고 train/test 분리 로직 보강 필요)
-- **`eunuhi/encode.py`** — 나이 구간을 중앙값이 아닌 순서형 정수(0~5)로 인코딩하는 대안, `배아 생성 주요 이유`를 멀티라벨 이진 인코딩. euiseo 버전과 유사하나 더 단순함
-- **`minseong/experiment/submission.ipynb`** — 저장소 내에서 가장 완성도 높은 대안 모델링 파이프라인:
-  - VarianceThreshold + 상관관계/VIF 기반 컬럼 드롭, `착상 전 유전 검사/PGD/PGS`를 IVF 조건부로만 0 대체하는 정교한 결측치 처리
-  - `Optuna`로 CatBoost 하이퍼파라미터 튜닝 (`depth`, `learning_rate`, `iterations`, `l2_leaf_reg` 등)
-  - 최종 모델로 `VotingClassifier(voting="soft")`에 Bagging/XGBoost/LightGBM/HistGradientBoosting/CatBoost를 가중치(`weights=[1,3,4,4,2]`) 부여해 앙상블 — Jaewon 파이프라인의 단일/블렌딩 모델보다 다양성이 높음
-- **`minseong/experiment/feature_selection.ipynb`** — LightGBM feature importance 기반 top-N 스윕(AUC vs. 피처 개수 곡선)과 Permutation Importance 비교. Jaewon의 RF importance + VIF/PCA 방식과 교차 검증용으로 참고 가치 있음
 
 ## 실행 방법
 
@@ -74,9 +56,9 @@ conda env create ...  # pandas, numpy, scikit-learn, imbalanced-learn, category_
                        # lightgbm, catboost, pycaret, pytorch_tabnet, missingno, seaborn, optuna
 ```
 
-1. 대회 `dataset.zip`을 각 작업 폴더 하위(`Jaewon/dataset/` 등, `.gitignore`로 제외됨)에 압축 해제
-2. `Jaewon/code/Processing_0218.ipynb` 실행 → 전처리된 `train/val/test_processing.csv` 생성
-3. `Jaewon/code/Modeling_tuning.ipynb` 실행 → 모델 비교/튜닝/앙상블
-4. `sample_submission["probability"]`에 `predict_proba[:, 1]`을 대입해 `submission/`에 저장 후 제출
+1. 대회 `dataset.zip`을 `code/dataset/`에 압축 해제 (`.gitignore`로 제외됨)
+2. `code/Processing_0218.ipynb` 실행 → 전처리된 `train/val/test_processing.csv` 생성
+3. `code/Modeling_tuning.ipynb` 실행 → 모델 비교/튜닝/앙상블
+4. `sample_submission["probability"]`에 `predict_proba[:, 1]`을 대입해 `code/submission/`에 저장 후 제출
 
 macOS에서 한글 폰트가 깨지면 `rc('font', family='AppleGothic')`, 다른 OS는 폰트명을 교체하세요.
