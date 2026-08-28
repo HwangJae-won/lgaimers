@@ -1,5 +1,5 @@
-code/__pycache__/
-code/dataset/
+code/**/__pycache__/
+code/**/dataset/
 *.log
 .DS_Store
 catboost_info/
